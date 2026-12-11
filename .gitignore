@@ -1,0 +1,26 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+config/secrets.php
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+/tmp/
+
+# Database backups and dumps
+*.sql
+*.sqlite
+*.db
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
