@@ -24,7 +24,7 @@ $base = BASE_URL;
             <a class="nav-link <?= str_contains($_SERVER['REQUEST_URI'] ?? '', '/dashboard') ? 'active' : '' ?>" href="<?= $base ?>/dashboard/"><span>▦</span> Overview</a>
             <a class="nav-link <?= str_contains($_SERVER['REQUEST_URI'] ?? '', '/accounts') ? 'active' : '' ?>" href="<?= $base ?>/accounts/"><span>▤</span> Accounts</a>
             <a class="nav-link <?= str_contains($_SERVER['REQUEST_URI'] ?? '', '/transactions') ? 'active' : '' ?>" href="<?= $base ?>/transactions/"><span>↕</span> Transactions</a>
-            <span class="nav-link nav-disabled"><span>◫</span> Budgets <small>Next</small></span>
+            <a class="nav-link <?= str_contains($_SERVER['REQUEST_URI'] ?? '', '/budgets') ? 'active' : '' ?>" href="<?= $base ?>/budgets/"><span>◫</span> Budgets</a>
             <span class="nav-link nav-disabled"><span>◎</span> Savings goals <small>Next</small></span>
             <span class="nav-link nav-disabled"><span>▥</span> Reports <small>Next</small></span>
         </nav>
